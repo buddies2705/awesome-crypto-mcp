@@ -391,6 +391,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Solana Wallet Security Scanner** | Solana | Scan wallets for threats & suspicious programs | 🟢 Live | [mohitparmar1/Solana-Wallet-Security-Scanner](https://github.com/mohitparmar1/Solana-Wallet-Security-Scanner) |
 | **Philidor DeFi Vault Risk** | DeFi vaults | 700+ vaults — Asset / Platform / Governance scoring | 🟢 Live | [Philidor-Labs/philidor-mcp](https://github.com/Philidor-Labs/philidor-mcp) |
 | **Heurist Mesh** | Multi-chain | Smart-contract security + on-chain analytics agents | 🟢 Live | [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) |
+| **Token Safety MCP** | Solana | Pay-per-call token safety, deep scan, and Pump.fun launch feed via x402 (USDC on Solana or Base). Hosted MCP, best-effort on-chain snapshot. | 🟢 Live | [tokensafety.dedyn.io/mcp](https://tokensafety.dedyn.io/mcp) |
 | **Web3 Assistant** | EVM | ABI analysis & secure contract method invocation | 🟢 Live | [EmanuelJr/web3-mcp-server](https://github.com/EmanuelJr/web3-mcp-server) |
 
 ---
