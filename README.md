@@ -214,6 +214,7 @@ Comprehensive coverage of the Solana ecosystem — wallets, swaps, memecoins, va
 | **Jupiter MCP** | DEX aggregator | Token swaps via Jupiter Ultra API | 🟢 Live | [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) |
 | **Solana Limit Order MCP** | Trading | Limit buy/sell orders via Jupiter | 🟢 Live | [dimitrov-d/solana-limit-order-mcp](https://github.com/dimitrov-d/solana-limit-order-mcp) |
 | **Raydium LaunchLab MCP** | Launchpad | Launch / buy / sell tokens on Raydium LaunchLab | 🟢 Live | [kukapay/raydium-launchlab-mcp](https://github.com/kukapay/raydium-launchlab-mcp) |
+| **Solana Token Launchpad MCP (Sendoff)** | Launchpad | Launch, buy, and sell Solana memecoins on Sendoff. Unsigned txs only. Creators earn 0.6% of every trade; LP locks at graduation | 🟢 Live | [rustymotor87-pixel/solana-token-launchpad-mcp](https://github.com/rustymotor87-pixel/solana-token-launchpad-mcp) |
 | **PumpSwap MCP** | DEX | Automated trading on PumpSwap | 🟢 Live | [kukapay/pumpswap-mcp](https://github.com/kukapay/pumpswap-mcp) |
 | **PumpFun Wallets MCP** | Analytics | Analyse wallets on Pump.fun and PumpSwap | 🟢 Live | [kukapay/pumpfun-wallets-mcp](https://github.com/kukapay/pumpfun-wallets-mcp) |
 | **Memecoin Observatory** | Analytics | Memecoin radar, social signals, whale tracking | 🟢 Live | [tony-42069/solana-mcp](https://github.com/tony-42069/solana-mcp) |
