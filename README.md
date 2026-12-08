@@ -442,6 +442,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Zebedee ZBD MCP** | Lightning | Micropayments & rewards | 🟢 Live | [zebedeeio/zbd-mcp-server](https://github.com/zebedeeio/zbd-mcp-server) |
 | **Base USDC Transfer** | Base | Free USDC transfers via Coinbase MPC | 🟢 Live | [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) |
 | **Universal Crypto MCP (x402)** | EVM + Solana | x402 Payment Protocol for AI agent payments | 🟢 Live | [nirholas/universal-crypto-mcp](https://github.com/nirholas/universal-crypto-mcp) |
+| **IMBA Wallet Agent MCP** | TRON (TRC-20) + TON + BTC | Virtual Visa/Mastercard cards (Apple/Google Pay), 150+ country travel eSIMs, 20,000+ gift cards via keyless docs MCP + Ed25519 spend MCP | 🟢 Live | [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) |
 
 ---
 
