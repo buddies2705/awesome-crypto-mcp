@@ -257,6 +257,7 @@ Comprehensive coverage of the Solana ecosystem — wallets, swaps, memecoins, va
 | **Ergo Explorer MCP** | Ergo | Tx history, address forensic analysis | 🟢 Live | [marctheshark3/ergo-mcp](https://github.com/marctheshark3/ergo-mcp) |
 | **Uniswap on Monad** | Monad | Uniswap V2 trading on Monad Testnet | 🟢 Live | [K115DuyBowl/Monad-Testnet-Uniswap-MCP-Server](https://github.com/K115DuyBowl/Monad-Testnet-Uniswap-MCP-Server) |
 | **Chainlist MCP** | EVM meta | Verified EVM chain info & RPC endpoints | 🟢 Live | [kukapay/chainlist-mcp](https://github.com/kukapay/chainlist-mcp) |
+| **Token Safety MCP** | Base | Token verdict, risk score, rug check, holder concentration, momentum (pay per call, x402 USDC) | 🟢 Live | [token-safety-mcp](https://token-safety-mcp.restockalarm.workers.dev/) |
 
 ---
 
