@@ -145,6 +145,7 @@ The all-in-one crypto MCP servers — designed to give an AI agent a unified sur
 | **GOAT** | Ethereum, Solana, Base + more | 200+ on-chain actions, "one MCP for all chains" | 💻 | 🟢 Live | [goat-sdk/goat](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol) |
 | **Bankless Onchain** | EVM | ERC-20, transactions, contract state | 💻 | 🟢 Live | [bankless/onchain-mcp](https://github.com/bankless/onchain-mcp) |
 | **WAIaaS** | EVM + Solana | Self-hosted wallet daemon, 59+ tools, policy engine | 💻 | 🟢 Live | [minhoyoo-iotrust/WAIaaS](https://github.com/minhoyoo-iotrust/WAIaaS) |
+| **BTB Finance** | 50+ EVM chains + Solana | 68 tools: risk-graded pools, LP range sims, wallet P&L, yields, swaps & bridges as dry-run sign links; free or x402 | ☁️ Remote | 🟢 Live | [btb.finance](https://btb.finance) · `https://mcp.btb.finance/` · [GitHub](https://github.com/btb-finance/BTBFrontend/tree/main/api-rs) |
 
 ---
 
