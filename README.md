@@ -162,6 +162,7 @@ MCPs from the major node, RPC, and blockchain-data infrastructure providers — 
 | **Moralis MCP** | Moralis | Wallet activity, token metrics, dapp usage on Moralis REST API | 💻 | 🟢 Live | [moralisweb3/moralis-mcp-server](https://github.com/moralisweb3/moralis-mcp-server) |
 | **thirdweb AI** | thirdweb | Insight, Engine, Storage, Nebula natural-language onchain | 💻 | 🟢 Live | [thirdweb-dev/ai](https://github.com/thirdweb-dev/ai) |
 | **Blockscout MCP** | Blockscout | Wraps Blockscout APIs for balances, tokens, NFTs | 💻 | 🟢 Live | [blockscout/mcp-server](https://github.com/blockscout/mcp-server) |
+| **Holosol SuperRPC MCP** | Holosol | 14-chain Solana + EVM RPC catalog, live break-even pricing quotes, funnel telemetry & x402 v2 RPC execution | ☁️ Remote | 🟢 Live | [holosol.xyz/mcp](https://holosol.xyz/mcp) |
 
 ---
 
