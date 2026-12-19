@@ -318,6 +318,7 @@ DeFi-native MCPs for lending markets, vaults, yields, and liquidity-pool risk.
 | **DefiLlama MCP** | DefiLlama | TVL, prices, stablecoin info | 🟢 Live | [dcSpark/mcp-server-defillama](https://github.com/dcSpark/mcp-server-defillama) |
 | **DeFi Yields MCP** | DefiLlama | Explore DeFi yield opportunities | 🟢 Live | [kukapay/defi-yields-mcp](https://github.com/kukapay/defi-yields-mcp) |
 | **Aave MCP** | Aave | Real-time lending markets on Aave | 🟢 Live | [kukapay/aave-mcp](https://github.com/kukapay/aave-mcp) |
+| **Bitpont MCP** | Aave, Morpho, Yearn | Find vaults by network and asset and model yield after costs | 🟢 Live | [Hosted setup](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) · [Earn example](https://www.bitpont.com/help/ai-agents/compare-earn-yield-and-costs/) |
 | **Euler Vaults MCP** | Euler Finance | Instant access to Euler lending vaults | 🟢 Live | [kukapay/euler-vaults-mcp](https://github.com/kukapay/euler-vaults-mcp) |
 | **Lista Vaults MCP** | Lista DAO | Track and act across Lista DAO lending vaults | 🟢 Live | [kukapay/lista-vaults-mcp](https://github.com/kukapay/lista-vaults-mcp) |
 | **Arcadia Finance** | Arcadia | Concentrated liquidity, leverage, rebalancing on Base / Optimism | 🟢 Live | [arcadia-finance/mcp-server](https://github.com/arcadia-finance/mcp-server) |
