@@ -367,7 +367,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Wallet Inspector MCP** | Multi-chain | Inspect wallet balances & on-chain activity | 🟢 Live | [kukapay/wallet-inspector-mcp](https://github.com/kukapay/wallet-inspector-mcp) |
 | **Tornado Cash MCP** | Ethereum | Track Tornado Cash deposits / withdrawals | 🟢 Live | [kukapay/tornado-cash-mcp](https://github.com/kukapay/tornado-cash-mcp) |
 | **PumpFun Wallets MCP** | Solana | Analyse Pump.fun & PumpSwap wallets | 🟢 Live | [kukapay/pumpfun-wallets-mcp](https://github.com/kukapay/pumpfun-wallets-mcp) |
-| **PNL trader kit** | Solana + Hyperliquid | Named traders, their live trades, calls and records; perps leaderboard; wallet trade history (18 read-only tools) | 🟢 Live | [pnl.social/agents](https://pnl.social/agents) |
+| **PNL trader kit** | Solana + Hyperliquid | Named traders, their live trades, calls and records; perps leaderboard; wallet trade history. Reads need no key; trades are signed by your own wallet | 🟢 Live | [pnl.social/agents](https://pnl.social/agents) |
 
 ---
 
