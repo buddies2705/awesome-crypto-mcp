@@ -428,6 +428,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Crypto News MCP** | NewsData | Aggregated crypto news | 🟢 Live | [kukapay/crypto-news-mcp](https://github.com/kukapay/crypto-news-mcp) |
 | **Crypto RSS MCP** | RSS feeds | Aggregated RSS news for agents | 🟢 Live | [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) |
 | **Kukapay News MCP** | Kukapay | Hosted aggregated crypto news MCP | 🟢 Live | [kukapay/kukapay-news-mcp](https://github.com/kukapay/kukapay-news-mcp) |
+| **Mooncatcher Wire MCP** | Mooncatcher Wire | Free keyless live crypto news ranked by market impact, Signals & AI digest | 🟢 Live | [mooncatcherwire.com/agents](https://www.mooncatcherwire.com/agents/) |
 | **Crypto Whitepapers MCP** | Whitepapers | Knowledge base of crypto whitepapers | 🟢 Live | [kukapay/crypto-whitepapers-mcp](https://github.com/kukapay/crypto-whitepapers-mcp) |
 | **Twitter Username Changes MCP** | X / Twitter | Track Twitter username history (alpha signals) | 🟢 Live | [kukapay/twitter-username-changes-mcp](https://github.com/kukapay/twitter-username-changes-mcp) |
 | **Dappier MCP** | Dappier | Real-time crypto + finance + news content | 🟢 Live | [DappierAI/dappier-mcp](https://github.com/DappierAI/dappier-mcp) |
