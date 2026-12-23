@@ -394,6 +394,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Web3 Assistant** | EVM | ABI analysis & secure contract method invocation | 🟢 Live | [EmanuelJr/web3-mcp-server](https://github.com/EmanuelJr/web3-mcp-server) |
 
 ---
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign transaction firewall, same-block token honeypot simulator, and EIP-712/x402 signature checker across 10 EVM chains & Solana (14 MCP tools, free verdicts + `@x402/mcp` paid reports).
 
 ## 🌉 Cross-Chain & Bridge MCPs
 
