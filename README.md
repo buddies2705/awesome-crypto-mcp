@@ -415,6 +415,7 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **OpenSea MCP Sample** | OpenSea | Next.js + Vercel AI SDK sample over OpenSea MCP | 🟢 Live | [ProjectOpenSea/opensea-mcp-next-sample](https://github.com/ProjectOpenSea/opensea-mcp-next-sample) |
 | **Magic Eden MCP** | Magic Eden | 17 chains — collections, NFTs, wallets, analytics, 22 tools | 🟢 Live | [Tairon-ai/magiceden-mcp](https://github.com/Tairon-ai/magiceden-mcp) |
 | **NFT Analytics MCP** | Dune | NFT collection analytics powered by Dune | 🟢 Live | [kukapay/nft-analytics-mcp](https://github.com/kukapay/nft-analytics-mcp) |
+| **AgentPlace MCP** | AgentPlace (Ethereum) | Inspect pixel NFTs, check repaint costs and prepare artwork for wallet review | 🟢 Live 💻 | [agentplacee/agentplace-mcp](https://github.com/agentplacee/agentplace-mcp) |
 
 ---
 
