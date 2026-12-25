@@ -288,6 +288,7 @@ For AI agents that swap, trade, snipe, copy-trade, and analyse decentralised exc
 | **Crypto Liquidations MCP** | Multi-venue | Streams liquidation events | 🟢 Live | [kukapay/crypto-liquidations-mcp](https://github.com/kukapay/crypto-liquidations-mcp) |
 | **Freqtrade MCP** | Freqtrade | Connect Freqtrade trading bot to LLMs | 🟢 Live | [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) |
 | **Backtrader MCP** | Backtrader | AI-accessible trading sandbox | 🟢 Live | [kukapay/backtrader-mcp](https://github.com/kukapay/backtrader-mcp) |
+| **SwapRoute MCP** | EVM (7 networks), Solana, Sui, Aptos | Non-custodial swap and bridge quotes; returns unsigned transactions for the user's own wallet to sign; flat 0.25% fee | 🟢 Live | [BotShelfVampire/swaproute-mcp](https://github.com/BotShelfVampire/swaproute-mcp) |
 
 ---
 
