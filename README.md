@@ -272,6 +272,7 @@ For AI agents that swap, trade, snipe, copy-trade, and analyse decentralised exc
 | **Uniswap PoolSpy** | Uniswap multi-chain | Track new Uniswap pools | 🟢 Live | [kukapay/uniswap-poolspy-mcp](https://github.com/kukapay/uniswap-poolspy-mcp) |
 | **Uniswap Price MCP** | Uniswap V3 | Real-time Uniswap V3 prices | 🟢 Live | [kukapay/uniswap-price-mcp](https://github.com/kukapay/uniswap-price-mcp) |
 | **Jupiter MCP** | Solana | Token swaps on Jupiter Ultra | 🟢 Live | [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) |
+| **SwapRail** | 100+ DEXs, 10 EVM chains | Best-route swap quotes and unsigned swap transactions, optional TxGuard pre-sign check | 🟢 Live | [idioma/swaprail](https://github.com/idioma/swaprail) |
 | **Aster Info MCP** | Aster DEX | Structured Aster market data | 🟢 Live | [kukapay/aster-info-mcp](https://github.com/kukapay/aster-info-mcp) |
 | **Binance Alpha MCP** | Binance Alpha | Track Binance Alpha trades | 🟢 Live | [kukapay/binance-alpha-mcp](https://github.com/kukapay/binance-alpha-mcp) |
 | **DEX Metrics MCP** | Multi-DEX | Trading volume metrics by chain & frontend | 🟢 Live | [kukapay/dex-metrics-mcp](https://github.com/kukapay/dex-metrics-mcp) |
