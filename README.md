@@ -288,6 +288,7 @@ For AI agents that swap, trade, snipe, copy-trade, and analyse decentralised exc
 | **Crypto Liquidations MCP** | Multi-venue | Streams liquidation events | 🟢 Live | [kukapay/crypto-liquidations-mcp](https://github.com/kukapay/crypto-liquidations-mcp) |
 | **Freqtrade MCP** | Freqtrade | Connect Freqtrade trading bot to LLMs | 🟢 Live | [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) |
 | **Backtrader MCP** | Backtrader | AI-accessible trading sandbox | 🟢 Live | [kukapay/backtrader-mcp](https://github.com/kukapay/backtrader-mcp) |
+| **Sato Agent** | Solana, Base, BNB Chain, Arbitrum, Polygon | Turns MCP agents into onchain agents for token swaps within owner-set limits | 🟡 Beta | [satohubai/sato-agent](https://github.com/satohubai/sato-agent) |
 
 ---
 
