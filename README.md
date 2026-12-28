@@ -145,6 +145,7 @@ The all-in-one crypto MCP servers — designed to give an AI agent a unified sur
 | **GOAT** | Ethereum, Solana, Base + more | 200+ on-chain actions, "one MCP for all chains" | 💻 | 🟢 Live | [goat-sdk/goat](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol) |
 | **Bankless Onchain** | EVM | ERC-20, transactions, contract state | 💻 | 🟢 Live | [bankless/onchain-mcp](https://github.com/bankless/onchain-mcp) |
 | **WAIaaS** | EVM + Solana | Self-hosted wallet daemon, 59+ tools, policy engine | 💻 | 🟢 Live | [minhoyoo-iotrust/WAIaaS](https://github.com/minhoyoo-iotrust/WAIaaS) |
+| **R7Lab MCP** | Base, Ethereum, Arbitrum, Optimism, Polygon, BSC, Solana | 20 read-only tools: token/wallet audit, DeFi yields, gas, stablecoin pegs, sentiment, ENS/SNS, Kimchi Premium & prediction markets | ☁️ / 💻 | 🟢 Live | [R7lab/r7lab-mcp-actors](https://github.com/R7lab/r7lab-mcp-actors) |
 
 ---
 
