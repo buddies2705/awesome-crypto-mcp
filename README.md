@@ -392,6 +392,8 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **Philidor DeFi Vault Risk** | DeFi vaults | 700+ vaults — Asset / Platform / Governance scoring | 🟢 Live | [Philidor-Labs/philidor-mcp](https://github.com/Philidor-Labs/philidor-mcp) |
 | **Heurist Mesh** | Multi-chain | Smart-contract security + on-chain analytics agents | 🟢 Live | [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) |
 | **Web3 Assistant** | EVM | ABI analysis & secure contract method invocation | 🟢 Live | [EmanuelJr/web3-mcp-server](https://github.com/EmanuelJr/web3-mcp-server) |
+| **Solana Rug Checker MCP** | Solana | 0–100 risk scoring: authorities, Token-2022 traps, holder concentration, batch mode | 🟢 Live | [blixtrade/solana-rug-checker](https://github.com/blixtrade/solana-rug-checker) |
+| **Multichain Rug Checker MCP** | 15+ chains | Auto-chain detection, ETH/BNB/Base/Arb/Solana/Sui/TON rug risk analysis | 🟢 Live | [blixtrade/multichain-rug-checker](https://github.com/blixtrade/multichain-rug-checker) |
 
 ---
 
@@ -456,6 +458,8 @@ For LLMs that need price, volume, market-cap, sentiment, and technical-analysis 
 | **PumpSwap MCP** | Solana | Automated PumpSwap trading | 🟢 Live | [kukapay/pumpswap-mcp](https://github.com/kukapay/pumpswap-mcp) |
 | **MCP Meme Deployer** | Solana | Deploy tradable memecoins via chat | 🟢 Live | [kirabuilds/mcp-meme-deployer](https://github.com/kirabuilds/mcp-meme-deployer) |
 | **PumpFun Wallets MCP** | Solana | Analyse Pump.fun & PumpSwap wallets | 🟢 Live | [kukapay/pumpfun-wallets-mcp](https://github.com/kukapay/pumpfun-wallets-mcp) |
+| **Memecoin MCP Server** | Solana + Multi | 88 endpoints: prices, holders, metadata, risk scores, launches, Token-2022 | 🟢 Live | [blixtrade/memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server) |
+| **Pump.fun MCP** | Solana | Real-time pump.fun launches, graduation tracking, bonding curve data | 🟢 Live | [blixtrade/pump-fun-mcp](https://github.com/blixtrade/pump-fun-mcp) |
 
 ---
 
