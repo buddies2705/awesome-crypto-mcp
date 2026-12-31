@@ -299,8 +299,8 @@ For AI agents that need access to centralised exchange APIs — trading, balance
 | --- | --- | --- | --- | --- |
 | **Binance MCP (nirholas)** | Binance | 478+ tools — spot, margin, futures, staking, NFT, copy trading | 🟢 Live | [nirholas/binance-mcp](https://github.com/nirholas/binance-mcp) |
 | **Bybit MCP (official)** | Bybit | 247 tools — full Bybit V5 API, spot, derivatives, block trading | 🟢 Live | [bybit-exchange/bybit-mcp](https://github.com/bybit-exchange/bybit-mcp) |
-| **Bybit Trading MCP** | Bybit | 22 market data + 11 account tools, WebSocket | 🟢 Live |
-| **CoinRebate** | Major crypto exchanges | CoinRebate compares trading fees, referral rebates and country availability across major crypto exchanges, with read-only MCP/API tools for AI agents. | 🟢 Live | [coinrebate.vip/en/developers](https://www.coinrebate.vip/en/developers) | [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) |
+| **Bybit Trading MCP** | Bybit | 22 market data + 11 account tools, WebSocket | 🟢 Live | [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) |
+| **CoinRebate** | Major crypto exchanges | CoinRebate compares trading fees, referral rebates and country availability across major crypto exchanges, with read-only MCP/API tools for AI agents. | 🟢 Live | [coinrebate.vip/en/developers](https://www.coinrebate.vip/en/developers) |
 | **Coinbase Base MCP** | Coinbase / Base | Wallet, contracts, NFTs, Morpho, onramp | 🟢 Live | [base/base-mcp](https://github.com/base/base-mcp) |
 | **Binance Announcements** | Binance | Latest announcements feed | 🟢 Live | [kukapay/binance-announcements-mcp](https://github.com/kukapay/binance-announcements-mcp) |
 | **Bybit Announcements** | Bybit | Latest announcements feed | 🟢 Live | [kukapay/bybit-announcements-mcp](https://github.com/kukapay/bybit-announcements-mcp) |
